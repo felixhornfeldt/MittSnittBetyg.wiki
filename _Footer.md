@@ -1,0 +1,1 @@
+Copyright Felix Hörnfeldt 2018-05-29
